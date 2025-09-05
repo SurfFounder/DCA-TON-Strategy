@@ -1,0 +1,12 @@
+{
+  "projects": [
+    {
+      "name": "DcaPool",
+      "path": "./contracts/dca_pool.tact",
+      "output": "./build",
+      "options": {
+        "external": true
+      }
+    }
+  ]
+}
